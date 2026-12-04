@@ -18,7 +18,7 @@
 
 * **Блок-схема Main:**
   <p align="center">
-  <img src="source/11_mai.svg" alt="Main:" width="400">
+  <img src="source/11_main.svg" alt="Main:" width="400">
 </p>
 
 ---
